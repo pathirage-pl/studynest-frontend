@@ -1,0 +1,45 @@
+.teachers-page { padding: 80px 8%; background: #0f172a; min-height: 100vh; }
+.header-content { text-align: center; margin-bottom: 50px; }
+.title { font-size: 2.5rem; color: white; }
+.highlight { background: linear-gradient(90deg, #60a5fa, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.subtitle { color: #94a3b8; margin-top: 10px; }
+
+.teachers-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 30px; 
+}
+
+.teacher-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.teacher-card:hover { transform: translateY(-10px); background: rgba(255, 255, 255, 0.06); }
+
+.image-wrapper { position: relative; height: 260px; overflow: hidden; background: #1e293b; }
+.image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+.subject-tag {
+  position: absolute; bottom: 12px; left: 12px;
+  background: #6366f1; color: white;
+  padding: 6px 14px; border-radius: 50px; font-size: 0.75rem; font-weight: 600;
+}
+
+.info-content { padding: 25px; text-align: center; }
+.info-content h3 { color: white; font-size: 1.25rem; margin-bottom: 8px; }
+.degree { color: #94a3b8; font-size: 0.85rem; margin-bottom: 15px; height: 40px; }
+
+.contact-link { font-size: 0.9rem; margin-bottom: 20px; color: #60a5fa; }
+.contact-link a { color: inherit; text-decoration: none; margin-left: 5px; }
+
+.view-btn {
+  width: 100%; background: transparent; border: 1px solid #6366f1;
+  color: #6366f1; padding: 10px; border-radius: 10px; cursor: pointer;
+  transition: 0.3s; font-weight: 600;
+}
+
+.view-btn:hover { background: #6366f1; color: white; }

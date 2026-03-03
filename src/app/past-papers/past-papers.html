@@ -1,0 +1,54 @@
+<div class="papers-container">
+  <div class="header-section">
+    <h1>Exams & <span class="gradient-text">Past Papers</span></h1>
+    <p>Find past papers, marking schemes and model papers in one place.</p>
+  </div>
+
+  <div class="filter-wrapper">
+    <div class="filter-grid">
+      <div class="filter-box">
+        <label>Exam Level</label>
+        <select [(ngModel)]="selectedExam">
+          <option *ngFor="let ex of exams" [value]="ex.code">{{ex.name}}</option>
+        </select>
+      </div>
+
+      <div class="filter-box">
+        <label>Resource Type</label>
+        <select [(ngModel)]="selectedType">
+          <option *ngFor="let t of types" [value]="t">{{t}}</option>
+        </select>
+      </div>
+
+      <div class="filter-box">
+        <label>Subject</label>
+        <select [(ngModel)]="selectedSubject">
+          <option value="All">All Subjects</option>
+          <option *ngFor="let sub of subjects" [value]="sub">{{sub}}</option>
+        </select>
+      </div>
+
+      <div class="filter-box">
+        <label>Year</label>
+        <select [(ngModel)]="selectedYear">
+          <option *ngFor="let y of years" [value]="y">{{y}}</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-search">Search Materials</button>
+  </div>
+
+  <div class="results-grid">
+    <div class="paper-card" *ngFor="let item of results">
+      <div class="card-tag">{{item.type}}</div>
+      <div class="card-body">
+        <h3>{{item.title}}</h3>
+        <p>{{item.subject}} • {{item.year}} • {{item.medium}}</p>
+      </div>
+      <div class="card-footer">
+        <button class="btn-preview">View Online</button>
+        <button class="btn-download">Download PDF</button>
+      </div>
+    </div>
+  </div>
+</div>

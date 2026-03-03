@@ -1,0 +1,105 @@
+<header class="hero-section">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🚀 Sri Lanka's #1 Premium Learning Hub</div>
+    <h1>Empower Your Future With <br><span class="gradient-text">Master-Class Resources</span> ✨</h1>
+    <p>Get instant access to over 750+ curated study materials for O/L and A/L students, designed by top-tier educators. 🇱🇰</p>
+    
+    <div class="search-container">
+      <div class="search-box">
+        <i class="search-icon">🔍</i>
+        <input type="text" #searchInput placeholder="What do you want to learn today? (e.g. Physics, Biology...)" (keyup.enter)="searchSubject(searchInput.value)">
+        <button class="btn-search" (click)="searchSubject(searchInput.value)">Search Now</button>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-emoji">📚</span>
+        <h3>{{ studyNotes }}+</h3>
+        <p>Premium Notes</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-emoji">🧪</span>
+        <h3>{{ subjects }}+</h3>
+        <p>Active Subjects</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-emoji">👨‍🎓</span>
+        <h3>{{ students }}k+</h3>
+        <p>Joined Students</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-emoji">🏆</span>
+        <h3>{{ successRate }}%</h3>
+        <p>Success Rate</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="resources-section">
+  <div class="section-header">
+    <h2 class="section-title">Explore Our <span class="accent-text">Resources</span></h2>
+    <p>High-quality content categorized for your exam success</p>
+  </div>
+
+  <div class="resource-grid">
+    <div class="res-card ol-theme">
+      <div class="card-header">
+        <div class="icon-box">📖</div>
+        <div>
+          <h3>O/L Academy</h3>
+          <p>Ordinary Level Resources</p>
+        </div>
+      </div>
+      <div class="subject-buttons">
+        <button (click)="navigateToSubject('ol', 'Mathematics')">Mathematics 📐</button>
+        <button (click)="navigateToSubject('ol', 'Science')">Science 🧪</button>
+        <button (click)="navigateToSubject('ol', 'English')">English 🇬🇧</button>
+        <button (click)="navigateToSubject('ol', 'History')">History 📜</button>
+        <button (click)="navigateToSubject('ol', 'Geography')">Geography 🌍</button>
+        <button (click)="navigateToSubject('ol', 'Sinhala')">Sinhala ✍️</button>
+      </div>
+      <a (click)="navigateToSubject('ol', '')" class="view-all">Explore all O/L subjects →</a>
+    </div>
+
+    <div class="res-card al-theme">
+      <div class="card-header">
+        <div class="icon-box">🎓</div>
+        <div>
+          <h3>A/L Excellence</h3>
+          <p>Advanced Level Resources</p>
+        </div>
+      </div>
+      <div class="subject-buttons">
+        <button (click)="navigateToSubject('al', 'Physics')">Physics ⚡</button>
+        <button (click)="navigateToSubject('al', 'Chemistry')">Chemistry ⚗️</button>
+        <button (click)="navigateToSubject('al', 'Biology')">Biology 🧬</button>
+        <button (click)="navigateToSubject('al', 'Combined Maths')">Combined Maths 🔢</button>
+        <button (click)="navigateToSubject('al', 'Accounting')">Accounting 📊</button>
+        <button (click)="navigateToSubject('al', 'Economics')">Economics 💹</button>
+      </div>
+      <a (click)="navigateToSubject('al', '')" class="view-all">Explore all A/L subjects →</a>
+    </div>
+
+    <div class="res-card paper-theme">
+      <div class="card-header">
+        <div class="icon-box">📝</div>
+        <div>
+          <h3>Exam Vault</h3>
+          <p>Past & Model Papers</p>
+        </div>
+      </div>
+      <div class="subject-buttons">
+        <button routerLink="/past-papers">2023 Papers 📂</button>
+        <button routerLink="/past-papers">Model Papers 🎯</button>
+        <button routerLink="/past-papers">Unit Exams 📑</button>
+        <button routerLink="/past-papers">Marking Schemes ✅</button>
+        <button routerLink="/past-papers">Term Tests 🏫</button>
+        <button routerLink="/past-papers">Predictive Papers 🔮</button>
+      </div>
+      <a routerLink="/past-papers" class="view-all">Enter Exam Vault →</a>
+    </div>
+  </div>
+</section>

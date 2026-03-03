@@ -1,0 +1,37 @@
+<div class="resources-page">
+  <div class="resources-header">
+    <h2 class="title">Academic <span class="highlight">Library</span></h2>
+    <p class="subtitle">Access premium learning materials for O/L and A/L streams.</p>
+  </div>
+
+  <div class="categories-grid">
+    <div class="category-card" *ngFor="let cat of resourceCategories">
+      <div class="card-header">
+        <span class="category-icon">{{ cat.icon }}</span>
+        <h3>{{ cat.title }}</h3>
+      </div>
+      <p>{{ cat.description }}</p>
+      
+      <div class="item-list">
+        <div class="resource-item" *ngFor="let item of cat.items">
+          <span class="file-icon">📄</span>
+          <span>{{ item }}</span>
+          <button class="btn-download">Download</button>
+        </div>
+      </div>
+      
+      <button class="view-all">Browse All {{ cat.title }}</button>
+    </div>
+  </div>
+
+  <div class="quick-access">
+    <div class="access-box ol-box">
+      <h4>O/L Resources</h4>
+      <p>Grades 10 & 11</p>
+    </div>
+    <div class="access-box al-box">
+      <h4>A/L Resources</h4>
+      <p>Science | Maths | Commerce | Arts</p>
+    </div>
+  </div>
+</div>

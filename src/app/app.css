@@ -1,0 +1,140 @@
+/* Global Typography - Using Inter as seen in your screenshots */
+:root {
+  --main-font: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--main-font);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Navbar - High-end Professional Look */
+.navbar {
+  background-color: #0f172a;
+  padding: 0 2rem;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Styling from Screenshot 290 */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 36px;
+  width: auto;
+}
+
+.logo-text {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 700; /* Bold as seen in the logo */
+  letter-spacing: -0.5px;
+}
+
+.logo-text span {
+  color: #6366f1; /* The purple/blue accent */
+}
+
+/* Nav Links - Exact Spacing and Weights */
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.nav-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500; /* Medium weight for links */
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #ffffff;
+}
+
+/* Auth Buttons Styling */
+.btn-login {
+  color: #ffffff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.8rem;
+}
+
+.btn-get-started {
+  background-color: #6366f1;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 50px; /* Rounded pill shape as per screenshot */
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.2);
+}
+
+/* Footer Section */
+.footer {
+  background-color: #0f172a;
+  color: #94a3b8;
+  padding: 4rem 2rem 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+}
+
+.footer-group h4 {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.footer-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-group ul li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-group a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-group a:hover {
+  color: #ffffff;
+}

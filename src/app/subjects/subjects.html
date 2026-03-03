@@ -1,0 +1,66 @@
+<div class="subjects-page">
+  <div class="page-header">
+    <div class="header-badge">📚 Digital Library</div>
+    <h1>Explore <span class="gradient-text">Study Materials</span></h1>
+    <p>Premium notes, past papers, and video lessons for Sri Lankan students.</p>
+  </div>
+
+  <div class="filter-wrapper">
+    <div class="medium-filter">
+      <button [class.active]="selectedMedium === 'Sinhala'" (click)="selectedMedium = 'Sinhala'">
+        <span>🇱🇰</span> Sinhala Medium
+      </button>
+      <button [class.active]="selectedMedium === 'English'" (click)="selectedMedium = 'English'">
+        <span>🇬🇧</span> English Medium
+      </button>
+    </div>
+  </div>
+
+  <div class="results-container">
+    <section class="subject-section" *ngIf="displayOL.length > 0">
+      <div class="section-title-area">
+        <h2 class="section-badge ol">Ordinary Level (O/L)</h2>
+        <span class="count-tag">{{ displayOL.length }} Subjects Found</span>
+      </div>
+      
+      <div class="subjects-grid">
+        <div class="subject-card" *ngFor="let sub of displayOL">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="subject-icon">{{ getEmoji(sub.name) }}</div>
+            <h3>{{ sub.name }}</h3>
+            <span class="medium-tag" *ngIf="sub.hasMedium">{{ selectedMedium }} Medium</span>
+            <span class="medium-tag lang" *ngIf="!sub.hasMedium">Language Module</span>
+          </div>
+          <button class="btn-enter">View Resources →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="subject-section" *ngIf="displayAL.length > 0">
+      <div class="section-title-area">
+        <h2 class="section-badge al">Advanced Level (A/L)</h2>
+        <span class="count-tag">{{ displayAL.length }} Subjects Found</span>
+      </div>
+
+      <div class="subjects-grid">
+        <div class="subject-card al-border" *ngFor="let sub of displayAL">
+          <div class="card-glow al-glow"></div>
+          <div class="card-content">
+            <div class="subject-icon">{{ getEmoji(sub.name) }}</div>
+            <h3>{{ sub.name }}</h3>
+            <span class="medium-tag">{{ selectedMedium }} Medium</span>
+          </div>
+          <button class="btn-enter al-btn">View Resources →</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="no-results" *ngIf="displayOL.length === 0 && displayAL.length === 0">
+      <div class="error-animation">🔍</div>
+      <h3>No subjects found!</h3>
+      <p>We couldn't find any resources matching your search. Try a different keyword.</p>
+      <button routerLink="/subjects" class="btn-reset">Refresh Subjects List</button>
+    </div>
+  </div>
+</div>

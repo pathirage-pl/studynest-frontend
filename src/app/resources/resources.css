@@ -1,0 +1,49 @@
+.resources-page { padding: 80px 8%; background: #0f172a; min-height: 100vh; color: white; }
+.resources-header { text-align: center; margin-bottom: 60px; }
+.title { font-size: 2.8rem; margin-bottom: 10px; }
+.highlight { background: linear-gradient(90deg, #60a5fa, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: bold; }
+.subtitle { color: #94a3b8; font-size: 1.1rem; }
+
+.categories-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+  gap: 30px; 
+}
+
+.category-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.category-card:hover { transform: translateY(-8px); background: rgba(255, 255, 255, 0.05); }
+
+.category-icon { font-size: 2.5rem; display: block; margin-bottom: 15px; }
+.category-card h3 { font-size: 1.5rem; margin-bottom: 12px; color: #f8fafc; }
+.category-card p { color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 25px; }
+
+.item-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 25px; }
+.resource-item {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.resource-item:hover { background: rgba(255, 255, 255, 0.08); }
+.file-icon { margin-right: 12px; }
+.btn-download { margin-left: auto; background: transparent; border: 1px solid #60a5fa; color: #60a5fa; padding: 4px 12px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; }
+.btn-download:hover { background: #60a5fa; color: white; }
+
+.view-all { width: 100%; padding: 12px; border-radius: 12px; border: none; background: #6366f1; color: white; font-weight: 600; cursor: pointer; }
+
+.quick-access { display: flex; gap: 20px; margin-top: 60px; }
+.access-box { flex: 1; padding: 40px; border-radius: 24px; text-align: center; cursor: pointer; transition: 0.3s; }
+.ol-box { background: linear-gradient(135deg, #059669 0%, #10b981 100%); }
+.al-box { background: linear-gradient(135deg, #7c3aed 0%, #8b5cf6 100%); }
+.access-box:hover { transform: scale(1.02); filter: brightness(1.1); }

@@ -1,0 +1,25 @@
+<div class="teachers-page">
+  <div class="header-content">
+    <h2 class="title">Our <span class="highlight">Teachers</span></h2>
+    <p class="subtitle">Expert guidance for your academic success.</p>
+  </div>
+
+  <div class="teachers-grid">
+    <div class="teacher-card" *ngFor="let teacher of teachers">
+      <div class="image-wrapper">
+        <img [src]="'/' + teacher.image" [alt]="teacher.name">
+        <div class="subject-tag">{{ teacher.subject }}</div>
+      </div>
+      
+      <div class="info-content">
+        <h3>{{ teacher.name }}</h3>
+        <p class="degree">{{ teacher.qualification }}</p>
+        <div class="contact-link">
+          <span class="icon">📧</span>
+          <a [href]="'mailto:' + teacher.email">{{ teacher.email }}</a>
+        </div>
+        <button class="view-btn">View Profile</button>
+      </div>
+    </div>
+  </div>
+</div>

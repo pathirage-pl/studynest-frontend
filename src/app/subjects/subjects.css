@@ -1,0 +1,180 @@
+/* --- Base Page Styles --- */
+.subjects-page {
+  padding: 140px 8% 80px;
+  background-color: #0f172a;
+  min-height: 100vh;
+  color: white;
+}
+
+.page-header { text-align: center; margin-bottom: 50px; }
+
+.header-badge {
+  background: rgba(99, 102, 241, 0.1);
+  color: #818cf8;
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 15px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #60a5fa, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  font-size: 3.5rem;
+}
+
+/* --- Professional Medium Switcher --- */
+.filter-wrapper { display: flex; justify-content: center; margin-bottom: 60px; }
+
+.medium-filter {
+  background: rgba(30, 41, 59, 0.8);
+  padding: 6px;
+  border-radius: 100px;
+  display: flex;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.medium-filter button {
+  padding: 12px 30px;
+  border-radius: 100px;
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.4s;
+}
+
+.medium-filter button.active {
+  background: #6366f1;
+  color: white;
+  box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4);
+}
+
+/* --- Section Title & Badge --- */
+.section-title-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 15px;
+}
+
+.section-badge {
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.ol { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+.al { background: rgba(139, 92, 246, 0.1); color: #8b5cf6; }
+
+.count-tag { color: #64748b; font-size: 0.85rem; font-weight: 500; }
+
+/* --- Advanced Card Design --- */
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.subject-card {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-glow {
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.05) 0%, transparent 70%);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.subject-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(99, 102, 241, 0.5);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.subject-card:hover .card-glow { opacity: 1; }
+
+.subject-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+}
+
+.subject-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.medium-tag { font-size: 0.8rem; color: #94a3b8; font-weight: 500; }
+.lang { color: #f59e0b; }
+
+.btn-enter {
+  margin-top: 25px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.05);
+  color: #cbd5e1;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.subject-card:hover .btn-enter {
+  background: #6366f1;
+  color: white;
+}
+
+.al-border:hover { border-color: #8b5cf6; }
+.al-glow { background: radial-gradient(circle, rgba(139, 92, 246, 0.05) 0%, transparent 70%); }
+.al-btn:hover { background: #8b5cf6 !important; }
+
+/* --- Empty State --- */
+.no-results { text-align: center; padding: 100px 0; }
+.error-animation { font-size: 5rem; margin-bottom: 20px; animation: pulse 2s infinite; }
+.btn-reset {
+  margin-top: 25px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
